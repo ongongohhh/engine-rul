@@ -1,0 +1,2 @@
+window,cap,alpha,samples,val_mae,method,dimensions,all_windows_val_mae,test_mae,test_rmse,over,under,bias,constant,constant_mae,train_windows,validation_windows
+60,100,300,175,11.283144960029125,statistics,75,7.502743955425513,14.926091816304655,19.674963393426818,35,65,-8.863950544752566,66.60660087901152,38.170811841777926,12059,2672

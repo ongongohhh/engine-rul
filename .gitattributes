@@ -1,0 +1,4 @@
+* text=auto eol=lf
+data/*.txt -text
+*.npy binary
+*.png binary
